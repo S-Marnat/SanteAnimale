@@ -2,7 +2,6 @@
 using SanteAnimale.Auth.Api.DTOs.Account;
 using SanteAnimale.Auth.Api.Entities;
 using SanteAnimale.Auth.Api.Services.Interfaces;
-using System.Security.Claims;
 
 namespace SanteAnimale.Auth.Api.Services.Implementations
 {
@@ -39,6 +38,7 @@ namespace SanteAnimale.Auth.Api.Services.Implementations
             }
 
             // Mettre à jour l'adresse e-mail de l'utilisateur
+            var oldEmail = user.Email;
             var resultEmail = await _userManager.SetEmailAsync(user, changeEmailDto.NewEmail);
 
             if (!resultEmail.Succeeded)
@@ -58,7 +58,7 @@ namespace SanteAnimale.Auth.Api.Services.Implementations
                     userId, string.Join(", ", resultUserName.Errors.Select(e => e.Description)));
 
                 // Rétablir l'ancien e-mail en cas d'échec de la modification du nom d'utilisateur
-                var resultRevertEmail = await _userManager.SetEmailAsync(user, user.Email);
+                var resultRevertEmail = await _userManager.SetEmailAsync(user, oldEmail);
 
                 if (!resultRevertEmail.Succeeded)
                 {
