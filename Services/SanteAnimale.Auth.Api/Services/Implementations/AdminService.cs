@@ -35,7 +35,7 @@ namespace SanteAnimale.Auth.Api.Services.Implementations
 
         public async Task<IEnumerable<UserReadDTO>> GetAllUsersAsync()
         {
-            var users = await _userManager.Users.ToListAsync();
+            var users = _userManager.Users.ToList();
             var result = new List<UserReadDTO>();
 
             foreach (var user in users)
