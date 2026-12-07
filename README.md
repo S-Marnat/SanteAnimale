@@ -18,7 +18,7 @@ Les suppressions en cascade se dérouleront dans un ordre bien précis :
 Ainsi, en cas d’erreurs de la suppression, l’élément initial existe toujours et l’utilisateur peut recommencer à tenter la suppression.
 
 
-## Auth (en cours d’implémentation)
+## Auth (Gel fonctionnel v1.0.0)
 
 Identité et authentification
 Projet API, utilise Identity, EF Core, JWT
@@ -28,7 +28,7 @@ Gère la connexion à l’application et la gestion des informations de connexio
   - Inscription d’un nouveau propriétaire
   - Connexion d’un propriétaire existant
   - Déconnexion d’un propriétaire
-  - Gestion du mot de passe oublié
+  - Gestion du mot de passe oublié (mot de passe oublié + réinitialisation du mot de passe)
 
 - Gestion des informations de connexion par un propriétaire :
   - Modification du mot de passe
@@ -36,9 +36,10 @@ Gère la connexion à l’application et la gestion des informations de connexio
   - Suppression du compte
 
 - Gestion des comptes par l’Administrateur de l’application :
-  - Affichage d’un compte par son email
+  - Affichage de tous les comptes de l'application
   - Affichage d’un compte par son Id
-  - Suppression d’un compte
+  - Affichage d’un compte par son Email
+  - Suppression d’un compte par son Id
 
 Le service Auth est le seul service responsable de l’authentification et du stockage des données Identity.
 Les autres services utilisent l’authentification JWT afin d’autoriser l’accès à leurs endpoints.
