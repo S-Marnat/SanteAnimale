@@ -1,0 +1,188 @@
+[
+  {
+    "DownstreamPathTemplate": "/api/auth/register",
+    "DownstreamScheme": "https",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 7221
+      }
+    ],
+    "UpstreamPathTemplate": "/api/auth/register",
+    "UpstreamHttpMethod": [ "POST" ]
+  },
+  {
+    "DownstreamPathTemplate": "/api/auth/login",
+    "DownstreamScheme": "https",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 7221
+      }
+    ],
+    "UpstreamPathTemplate": "/api/auth/login",
+    "UpstreamHttpMethod": [ "POST" ]
+  },
+  {
+    "DownstreamPathTemplate": "/api/auth/logout",
+    "DownstreamScheme": "https",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 7221
+      }
+    ],
+    "UpstreamPathTemplate": "/api/auth/logout",
+    "UpstreamHttpMethod": [ "POST" ]
+  },
+  {
+    "DownstreamPathTemplate": "/api/auth/forgot-password",
+    "DownstreamScheme": "https",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 7221
+      }
+    ],
+    "UpstreamPathTemplate": "/api/auth/forgot-password",
+    "UpstreamHttpMethod": [ "POST" ]
+  },
+  {
+    "DownstreamPathTemplate": "/api/auth/reset-password",
+    "DownstreamScheme": "https",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 7221
+      }
+    ],
+    "UpstreamPathTemplate": "/api/auth/reset-password",
+    "UpstreamHttpMethod": [ "POST" ]
+  },
+  {
+    "DownstreamPathTemplate": "/api/auth/refresh-token",
+    "DownstreamScheme": "https",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 7221
+      }
+    ],
+    "UpstreamPathTemplate": "/api/auth/refresh-token",
+    "UpstreamHttpMethod": [ "POST" ]
+  },
+
+  {
+    "DownstreamPathTemplate": "/api/account/change-password",
+    "DownstreamScheme": "https",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 7221
+      }
+    ],
+    "UpstreamPathTemplate": "/api/account/change-password",
+    "UpstreamHttpMethod": [ "POST" ],
+    "AuthenticationOptions": {
+      "AuthenticationProviderKey": "Bearer",
+      "AllowedScopes": []
+    }
+  },
+  {
+    "DownstreamPathTemplate": "/api/account/change-email",
+    "DownstreamScheme": "https",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 7221
+      }
+    ],
+    "UpstreamPathTemplate": "/api/account/change-email",
+    "UpstreamHttpMethod": [ "POST" ],
+    "AuthenticationOptions": {
+      "AuthenticationProviderKey": "Bearer",
+      "AllowedScopes": []
+    }
+  },
+  {
+    "DownstreamPathTemplate": "/api/account/delete-account",
+    "DownstreamScheme": "https",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 7221
+      }
+    ],
+    "UpstreamPathTemplate": "/api/account/delete-account",
+    "UpstreamHttpMethod": [ "DELETE" ],
+    "AuthenticationOptions": {
+      "AuthenticationProviderKey": "Bearer",
+      "AllowedScopes": []
+    }
+  },
+
+  {
+    "DownstreamPathTemplate": "/api/admin/users",
+    "DownstreamScheme": "https",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 7221
+      }
+    ],
+    "UpstreamPathTemplate": "/api/admin/users",
+    "UpstreamHttpMethod": [ "GET" ],
+    "AuthenticationOptions": {
+      "AuthenticationProviderKey": "Bearer",
+      "AllowedScopes": []
+    }
+  },
+  {
+    "DownstreamPathTemplate": "/api/admin/user/id/{id}",
+    "DownstreamScheme": "https",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 7221
+      }
+    ],
+    "UpstreamPathTemplate": "/api/admin/user/id/{id}",
+    "UpstreamHttpMethod": [ "GET" ],
+    "AuthenticationOptions": {
+      "AuthenticationProviderKey": "Bearer",
+      "AllowedScopes": []
+    }
+  },
+  {
+    "DownstreamPathTemplate": "/api/admin/user/email/{email}",
+    "DownstreamScheme": "https",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 7221
+      }
+    ],
+    "UpstreamPathTemplate": "/api/admin/user/email/{email}",
+    "UpstreamHttpMethod": [ "GET" ],
+    "AuthenticationOptions": {
+      "AuthenticationProviderKey": "Bearer",
+      "AllowedScopes": []
+    }
+  },
+  {
+    "DownstreamPathTemplate": "/api/admin/user/{id}",
+    "DownstreamScheme": "https",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 7221
+      }
+    ],
+    "UpstreamPathTemplate": "/api/admin/user/{id}",
+    "UpstreamHttpMethod": [ "DELETE" ],
+    "AuthenticationOptions": {
+      "AuthenticationProviderKey": "Bearer",
+      "AllowedScopes": []
+    }
+  }
+]

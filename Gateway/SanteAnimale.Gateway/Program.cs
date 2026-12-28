@@ -1,6 +1,9 @@
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.IdentityModel.Tokens;
+using Ocelot.DependencyInjection;
+using Ocelot.Middleware;
 using System.Text;
+using SanteAnimale.Gateway.Tools;
 
 var builder = WebApplication.CreateBuilder(args);
 ConfigurationManager configuration = builder.Configuration;
@@ -37,13 +40,27 @@ builder.Services.AddAuthentication(options =>
 builder.Services.AddAuthorization();
 
 
+// Configuration d'Ocelot
+// Génération du fichier de configuration Ocelot
+GenerateOcelotConfiguration.Generate(builder.Environment.ContentRootPath);
+
+// Chargement du fichier de configuration généré
+builder.Configuration.AddJsonFile("ocelot.json", optional: false, reloadOnChange: true);
+
+// Ajout des services Ocelot
+builder.Services.AddOcelot();
+
+
 // Construction de l'API
 var app = builder.Build();
 
 
 // Pipeline HTTP
+app.UseHttpsRedirection();
+
 app.UseAuthentication();
 app.UseAuthorization();
 
+await app.UseOcelot();
 
 app.Run();
