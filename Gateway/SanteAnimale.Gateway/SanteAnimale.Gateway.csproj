@@ -8,6 +8,8 @@
 
   <ItemGroup>
     <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="11.0.1" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="11.0.1" />
+    <PackageReference Include="Microsoft.Bcl.Cryptography" Version="11.0.1" />
     <PackageReference Include="Ocelot" Version="25.0.3" />
   </ItemGroup>
 

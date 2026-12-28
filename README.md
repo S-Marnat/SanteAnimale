@@ -55,7 +55,7 @@ Gère l’interface utilisateur Web de l’application.
 Au besoin, le front pourra être divisé en plusieurs projets pour plus de clarté.
 
 
-## Gateway (non implémenté)
+## Gateway (implémenté au fur et à mesure de l'implémentation des APIs)
 
 Passerelle
 Projet minimal, utilise Ocelot, JWT
