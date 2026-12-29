@@ -1,5 +1,6 @@
 <Solution>
   <Project Path="Gateway/SanteAnimale.Gateway/SanteAnimale.Gateway.csproj" />
   <Project Path="Services/SanteAnimale.Auth.Api/SanteAnimale.Auth.Api.csproj" />
+  <Project Path="Services/SanteAnimale.Profils.Api/SanteAnimale.Profils.Api.csproj" Id="04c0261d-9082-4a74-aa3b-31dbc2c4b53d" />
   <Project Path="Tests/SanteAnimale.Auth.Tests/SanteAnimale.Auth.Tests.csproj" Id="7bf8b030-53fa-4775-bd80-2d246da919e3" />
 </Solution>
